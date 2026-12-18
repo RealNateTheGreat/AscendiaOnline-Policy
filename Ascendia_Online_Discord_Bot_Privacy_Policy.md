@@ -1,7 +1,9 @@
 # Ascendia Online — Discord Bot Privacy Policy
 
 **Last updated:** December 18, 2026  
-**Effective date:** December 18, 2026
+
+**Effective date:** December 18, 2026  
+
 **Discord Application ID:** 1581240078754385953
 
 ## 1. About this policy
