@@ -1,83 +1,117 @@
 # Ascendia Online — Discord Bot Privacy Policy
 
-**Last updated:** December 18, 2026  
-
-**Effective date:** December 18, 2026  
-
+**Last Updated:** December 18, 2026  
+**Effective Date:** December 18, 2026  
 **Discord Application ID:** 1581240078754385953
 
-## 1. About this policy
+## 1. About This Policy
 
-This Privacy Policy explains how the Ascendia Online management team collects, uses, stores and protects information through the official Ascendia Online Discord application (the "Bot"). The Bot supports the Discord community for Ascendia Online, a Roblox MMORPG.
+This Privacy Policy explains how the Ascendia Online management team collects, uses, stores, and protects information through the official Ascendia Online Discord application (the "Bot").
 
-This policy covers the Bot and its Discord features. It does not cover separate data processing by Roblox, Discord itself, the game or other sections of the Ascendia Online website.
+The Bot supports the official Discord community for Ascendia Online, a massively multiplayer online role-playing game (MMORPG) developed on the Roblox platform.
 
-## 2. Information we process
+This policy applies specifically to the Bot and its Discord functionality. It does not cover separate data processing by Roblox, Discord, or other Ascendia Online services.
 
-Depending on the features you use or interact with, the Bot may process:
+## 2. Information We Process
 
-- Discord user IDs, usernames, server membership information, roles, and join or departure events.
-- Community progression information, including XP and levels.
-- Current presence information, such as online availability, for community activity and presence-dependent event features.
-- Message content, commands, links and related message information for XP validation, moderation, security and support.
-- Support ticket messages and transcripts, giveaway entries and moderation records necessary to administer those features.
+Depending on the features you interact with, the Bot may process the following information:
 
-Please do not send passwords, payment information or other sensitive personal information through the Bot or support tickets.
+- Discord user IDs and usernames.
+- Server membership information and assigned roles.
+- Member join and departure events.
+- Experience points (XP) and community levels.
+- Discord presence and online availability.
+- Message content, commands, and links.
+- Support ticket messages and transcripts.
+- Moderation records and giveaway participation information.
 
-## 3. How we use information
+Users should not submit passwords, payment information, or other sensitive personal information through the Bot or support tickets.
 
-We use information to manage member onboarding and roles; administer progression and community rewards; operate giveaways and events; process commands; detect spam, harmful links and suspicious activity; manage support tickets and transcripts; and assist authorized staff with moderation and community operations.
+## 3. How We Use Information
 
-Presence-based features may use members' current availability, including for certain event or giveaway checks. We do not use message content to train machine learning or AI models. We do not sell Discord API data or share it with advertisers or data brokers.
+Information is processed to support the following functionality:
 
-We limit the processing of information to what is necessary for the Bot's features and permitted under applicable Discord policies and law.
+- Automated member onboarding and role assignments.
+- Community leveling and progression rewards.
+- Community engagement and giveaway management.
+- Moderation and server security.
+- Spam, phishing, and malicious link detection.
+- Honeypot protection against potentially compromised accounts.
+- Support ticket management and transcript generation.
+- Member activity and online availability checks.
 
-## 4. Data storage and retention
+We do not sell Discord API data, share it with advertisers or data brokers, or use message content to train artificial intelligence or machine learning models.
 
-Some Discord API information, including member identifiers and progression records, is stored outside Discord to maintain functionality across sessions. XP and level records may be retained for longer than 30 days while required to maintain community progression.
+Information is processed only as necessary to provide the Bot's functionality and as permitted by applicable laws and Discord's developer requirements.
 
-Current presence information and ordinary message content are not retained in external storage. Ticket transcripts, where generated, are retained within Discord rather than in an external transcript archive.
+## 4. Data Storage and Retention
 
-We retain information only for as long as needed for its stated purpose and applicable obligations. Users may request deletion of data associated with their account. Deleting progression records may result in the loss of XP or levels.
+Certain information, including Discord user IDs, XP, and community levels, may be stored outside Discord to maintain functionality between sessions.
 
-## 5. Data security
+Community progression records may be retained for longer than 30 days when necessary to preserve member levels and rewards.
 
-We use encryption at rest for externally stored Discord API data. Access to stored information and support records is restricted to authorized personnel who require it for their responsibilities.
+Presence information and message content are not retained in external storage. Support ticket transcripts are retained within Discord rather than in an external transcript archive.
 
-No method of storage or transmission is completely secure. If we become aware of unauthorized access to API data, we will take appropriate steps and provide notifications as required by applicable law and Discord's developer requirements.
+Information is retained only for as long as necessary to support its intended purpose and applicable obligations. Users may request the deletion of their stored information at any time.
 
-## 6. Information sharing
+Deleting community progression information may result in the permanent loss of accumulated XP, levels, and associated rewards.
 
-Information may be available to authorized Ascendia Online team members for community management, moderation and support. Necessary data may be processed by hosting or infrastructure service providers solely to operate the Bot, subject to applicable safeguards and Discord's requirements.
+## 5. Data Security
 
-Information may also be disclosed where legally required or otherwise permitted under Discord's developer requirements.
+Externally stored Discord API data is encrypted at rest.
 
-Discord independently processes data under its own Privacy Policy: https://discord.com/privacy.
+Access to stored information is restricted to authorized Ascendia Online personnel who require access to perform their responsibilities.
 
-## 7. Your privacy choices and data requests
+We take reasonable measures to protect information against unauthorized access, disclosure, alteration, and loss.
 
-You may contact our management team to request access to, correction of or deletion of personal information maintained by the Bot, subject to applicable law.
+In the event of unauthorized access to API data, we will take appropriate action and provide notifications as required by applicable laws and Discord's developer requirements.
 
-To submit a request:
+## 6. Information Sharing
+
+Information may be accessed by authorized Ascendia Online management and moderation personnel for legitimate community management, security, and player support purposes.
+
+Necessary information may also be processed by hosting and infrastructure providers responsible for operating the Bot, subject to applicable safeguards and Discord's requirements.
+
+Information may be disclosed when legally required or otherwise permitted under Discord's developer requirements.
+
+Discord independently processes information in accordance with its own Privacy Policy, available at https://discord.com/privacy.
+
+## 7. User Rights and Data Deletion
+
+Users may request access to, correction of, or deletion of their stored personal information, subject to applicable laws.
+
+To submit a request, users may:
 
 1. Open a support ticket in the official Ascendia Online Discord server.
-2. State that your request concerns privacy or data deletion.
-3. Provide the Discord user ID associated with the request, if needed for verification.
+2. State that the request concerns privacy or data deletion.
+3. Provide their Discord user ID, if necessary, for verification.
 
-Authorized management personnel will verify the request, process applicable deletions and provide confirmation. If information must be retained for a lawful reason, we will explain the relevant limitation where permitted.
+Alternatively, users may contact us directly by email at perryng456@gmail.com.
 
-The Bot does not currently offer a separate opt-out setting for presence or message-content processing. Users can contact management with questions or privacy concerns.
+Requests will be reviewed by authorized management personnel. Once the requesting user's identity has been verified, applicable information will be deleted, and confirmation will be provided.
 
-If you no longer have access to the Discord server, contact us at [insert functioning privacy contact email or public request form URL].
+The Bot does not currently provide a dedicated opt-out mechanism for presence or message content processing. Users may contact management regarding privacy concerns.
 
-## 8. Age requirements
+## 8. Age Requirements
 
-The Bot is intended for users who meet Discord's applicable minimum age requirements. We do not knowingly collect information through the Bot from users below those requirements. If you believe such information has been collected, please contact us so we can take appropriate action.
+The Bot is intended for users who meet Discord's applicable minimum age requirements.
 
-## 9. Updates to this policy
+We do not knowingly collect information from individuals below these requirements. If we become aware that such information has been collected, appropriate measures will be taken.
 
-We may update this policy to reflect changes in the Bot, our data practices or applicable requirements. The current version will be made available on our official website, with the date of the most recent update shown above. We will provide notice of material changes where required.
+## 9. Changes to This Privacy Policy
 
-## 10. Contact us
+We may update this Privacy Policy to reflect changes to the Bot's functionality, data handling practices, or applicable requirements.
 
-For questions, concerns or requests regarding this policy, contact the Ascendia Online management team through the official Discord server's support ticket system or at [insert functioning privacy contact email or public request form URL].
+The latest version will remain publicly available through our official privacy policy page. The date of the most recent update will be displayed at the beginning of this document.
+
+## 10. Contact Information
+
+For privacy-related questions, concerns, or data deletion requests, please contact the Ascendia Online management team.
+
+**Email:** perryng456@gmail.com
+
+**Discord:** Official Ascendia Online Discord server, through our support ticket system.
+
+---
+
+Copyright © 2026 Ascendia Online. All rights reserved.
